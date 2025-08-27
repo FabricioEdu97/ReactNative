@@ -43,7 +43,6 @@ export default function App() {
     <PaperProvider>
       <StatusBar barStyle="light-content" backgroundColor="#667eea" />
       <View style={styles.gradientContainer}>
-        {/* Camada de gradiente superior */}
         <View style={styles.gradientLayer1} />
         <View style={styles.gradientLayer2} />
         <View style={styles.gradientLayer3} />
@@ -150,7 +149,7 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     height: '30%',
-    backgroundColor: '#4f46e5', // Azul mais escuro
+    backgroundColor: '#4f46e5',
     opacity: 0.8,
   },
   gradientLayer2: {
@@ -159,7 +158,7 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     height: '40%',
-    backgroundColor: '#667eea', // Azul principal
+    backgroundColor: '#667eea',
     opacity: 0.7,
   },
   gradientLayer3: {
@@ -168,7 +167,7 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     height: '30%',
-    backgroundColor: '#93c5fd', // Azul claro
+    backgroundColor: '#93c5fd',
     opacity: 0.6,
   },
   gradientLayer4: {
@@ -177,7 +176,7 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     height: '20%',
-    backgroundColor: '#e0e7ff', // Azul muito claro
+    backgroundColor: '#e0e7ff',
     opacity: 0.4,
   },
   container: {
